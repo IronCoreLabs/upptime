@@ -24,22 +24,22 @@
     "url": "https://api.ironcorelabs.com/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.ironcorelabs.com.ico",
     "slug": "iron-core-identity-service",
-    "status": "down",
+    "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 204,
-    "timeDay": 130,
-    "timeWeek": 184,
-    "timeMonth": 181,
+    "timeDay": 131,
+    "timeWeek": 178,
+    "timeMonth": 180,
     "timeYear": 195,
     "dailyMinutesDown": {
       "2026-01-27": 12,
       "2026-06-25": 0,
       "2026-11-01": 5,
-      "2026-12-06": 0
+      "2026-12-06": 5
     }
   },
   {
