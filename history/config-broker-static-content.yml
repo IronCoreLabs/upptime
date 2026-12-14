@@ -1,7 +1,7 @@
 url: https://config.ironcorelabs.com/static/kms/aws/awsRegion.png
-status: up
-code: 200
-responseTime: 33
-lastUpdated: 2026-12-13T23:03:09.210Z
+status: down
+code: 404
+responseTime: 78
+lastUpdated: 2026-12-14T18:15:26.152Z
 startTime: 2022-07-18T22:18:16.000Z
 generator: Upptime <https://github.com/upptime/upptime>
