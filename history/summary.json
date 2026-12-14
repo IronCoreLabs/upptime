@@ -88,19 +88,20 @@
     "url": "https://config.ironcorelabs.com/static/kms/aws/awsRegion.png",
     "icon": "https://icons.duckduckgo.com/ip3/config.ironcorelabs.com.ico",
     "slug": "config-broker-static-content",
-    "status": "up",
+    "status": "down",
     "uptime": "99.74%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 50,
-    "timeDay": 33,
-    "timeWeek": 51,
-    "timeMonth": 54,
+    "timeDay": 56,
+    "timeWeek": 55,
+    "timeMonth": 55,
     "timeYear": 54,
     "dailyMinutesDown": {
-      "2026-01-27": 11
+      "2026-01-27": 11,
+      "2026-12-14": 0
     }
   }
 ]
